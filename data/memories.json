@@ -1,0 +1,128 @@
+[
+  {
+    "id": "m01",
+    "text": "the client is Asha Rao, operations director at Meridian",
+    "importance": 9,
+    "created_turn": 1,
+    "last_used_turn": 1
+  },
+  {
+    "id": "m02",
+    "text": "the board pack is due friday the ninth at noon",
+    "importance": 9,
+    "created_turn": 2,
+    "last_used_turn": 2
+  },
+  {
+    "id": "m03",
+    "text": "she reads for decisions, not detail",
+    "importance": 8,
+    "created_turn": 3,
+    "last_used_turn": 3
+  },
+  {
+    "id": "m04",
+    "text": "the migration slipped six weeks last year and she remembers",
+    "importance": 7,
+    "created_turn": 4,
+    "last_used_turn": 4
+  },
+  {
+    "id": "m05",
+    "text": "legal flagged the data residency clause in the A contract",
+    "importance": 7,
+    "created_turn": 6,
+    "last_used_turn": 6
+  },
+  {
+    "id": "m06",
+    "text": "finance wants a three year total cost, not a monthly price",
+    "importance": 6,
+    "created_turn": 8,
+    "last_used_turn": 8
+  },
+  {
+    "id": "m07",
+    "text": "supplier B can start in three weeks",
+    "importance": 6,
+    "created_turn": 10,
+    "last_used_turn": 10
+  },
+  {
+    "id": "m08",
+    "text": "supplier A is cheapest but cannot start before april",
+    "importance": 6,
+    "created_turn": 11,
+    "last_used_turn": 11
+  },
+  {
+    "id": "m09",
+    "text": "we talked about the weather in bengaluru for a while",
+    "importance": 1,
+    "created_turn": 14,
+    "last_used_turn": 14
+  },
+  {
+    "id": "m10",
+    "text": "she mentioned a podcast about supply chains",
+    "importance": 2,
+    "created_turn": 18,
+    "last_used_turn": 18
+  },
+  {
+    "id": "m11",
+    "text": "the call quality was poor for the first five minutes",
+    "importance": 1,
+    "created_turn": 22,
+    "last_used_turn": 22
+  },
+  {
+    "id": "m12",
+    "text": "she asked whether we could send slides afterwards",
+    "importance": 4,
+    "created_turn": 26,
+    "last_used_turn": 26
+  },
+  {
+    "id": "m13",
+    "text": "the previous vendor was replaced over reliability",
+    "importance": 5,
+    "created_turn": 30,
+    "last_used_turn": 30
+  },
+  {
+    "id": "m14",
+    "text": "someone mentioned a fourth supplier but no contact was found",
+    "importance": 3,
+    "created_turn": 34,
+    "last_used_turn": 34
+  },
+  {
+    "id": "m15",
+    "text": "she prefers a call on friday mornings",
+    "importance": 8,
+    "created_turn": 38,
+    "last_used_turn": 38
+  },
+  {
+    "id": "m16",
+    "text": "the team uses a tool that B integrates with natively",
+    "importance": 5,
+    "created_turn": 42,
+    "last_used_turn": 42
+  },
+  {
+    "id": "m17",
+    "text": "lunch was ordered late and nobody minded",
+    "importance": 1,
+    "created_turn": 48,
+    "last_used_turn": 48
+  },
+  {
+    "id": "m18",
+    "text": "a competitor announcement is expected the same week",
+    "importance": 4,
+    "created_turn": 55,
+    "last_used_turn": 55
+  }
+]
